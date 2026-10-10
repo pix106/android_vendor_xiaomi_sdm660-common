@@ -269,7 +269,6 @@ PRODUCT_PACKAGES += \
     libdrc \
     libsmwrapper \
     libsurround_3mic_proc \
-    libmisoundfx \
     libspatialaudio \
     com.qualcomm.qti.imscmservice@1.0 \
     com.qualcomm.qti.imscmservice@2.0_vendor \
